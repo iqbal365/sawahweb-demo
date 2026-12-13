@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- GANTI: judul tab browser -->
+<title>Toko Berkah Hasil Bumi — Produk Lokal Indonesia</title>
+<meta name="description" content="Belanja produk UMKM & petani Indonesia via WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',sans-serif;color:#263238;background:#FFF8E7;line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.display{font-family:'Fredoka',sans-serif;line-height:1.15}
+.hand{font-family:'Caveat',cursive}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:9px;background:#25D366;color:#fff;font-weight:800;
+ padding:14px 26px;border-radius:999px;text-decoration:none;box-shadow:0 5px 0 #128C4B;transition:.15s;border:none;cursor:pointer;font-size:16px}
+.btn:hover{transform:translateY(-2px) rotate(-.5deg);box-shadow:0 7px 0 #128C4B}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #128C4B}
+.btn-gabah{background:#F2B705;color:#4A3200;box-shadow:0 5px 0 #B8860B}
+.btn-gabah:hover{box-shadow:0 7px 0 #B8860B}
+.badge{display:inline-block;background:#C0392B;color:#fff;font-weight:800;font-size:12px;letter-spacing:1px;
+ padding:5px 13px;border-radius:999px;transform:rotate(-2deg)}
+.card{background:#fff;border:2.5px solid #263238;border-radius:22px;box-shadow:6px 6px 0 rgba(38,50,56,.14);
+ transition:.18s}
+.card:hover{transform:translateY(-4px) rotate(-.4deg)}
+.wave{display:block;width:100%}
+section{padding:64px 0}
+.sec-title{font-size:clamp(28px,5vw,42px);text-align:center;margin-bottom:8px}
+.sec-sub{text-align:center;color:#6D4C2F;max-width:560px;margin:0 auto 38px}
+.grid{display:grid;gap:22px}
+@media(min-width:760px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+.price{font-family:'Fredoka';font-weight:700}
+.coret{text-decoration:line-through;color:#9E9E9E;font-size:.85em}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:50;background:#25D366;width:62px;height:62px;border-radius:50%;
+ display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.3);animation:goyang 2.4s ease-in-out infinite}
+@keyframes goyang{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(5deg) scale(1.06)}}
+.reveal{opacity:0;transform:translateY(26px);transition:.6s}
+.reveal.on{opacity:1;transform:none}
+footer{background:#1B4D2E;color:#E8F5E9;padding:44px 0 30px;text-align:center}
+footer .brand{font-family:'Fredoka';font-size:20px;color:#FFD54F}
+.stempel{position:absolute;opacity:.9;pointer-events:none}
+.kertas{background-image:radial-gradient(rgba(109,76,47,.07) 1px,transparent 1px);background-size:22px 22px}
+</style>
+</head>
+<body>
+
+<header class="kertas" style="background:#E8F5E9;position:relative;overflow:hidden">
+<div class="wrap" style="padding:52px 20px 8px;display:flex;flex-wrap:wrap;gap:24px;align-items:center">
+<div style="flex:1 1 340px">
+<span class="badge" style="background:#2E7D32">🌾 PRODUK LOKAL PILIHAN</span>
+<!-- GANTI: nama toko Anda -->
+<h1 style="font-size:clamp(36px,7vw,58px);color:#1B4D2E;margin:14px 0 6px">Toko Berkah<br><span style="color:#F2B705;text-shadow:2px 2px 0 #6D4C2F">Hasil Bumi</span></h1>
+<p class="hand" style="font-size:27px;color:#6D4C2F;transform:rotate(-1.5deg)">dari petani langsung ke dapurmu~</p>
+<p style="margin:14px 0 24px;max-width:460px">Produk UMKM & petani Indonesia, dikemas rapi, kirim ke seluruh Indonesia. Bayar transfer / e-wallet / COD.</p>
+<a class="btn" href="#produk">Belanja Sekarang ↓</a>
+</div>
+<div style="flex:0 1 290px;margin:0 auto;position:relative">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="250" height="275" role="img" aria-label="Tono maskot SawahWeb">
+<g stroke-linecap="round" stroke-linejoin="round">
+  <!-- kaki + sandal jepit -->
+  <path d="M92 168 L86 200" stroke="#263238" stroke-width="7" fill="none"/>
+  <path d="M110 168 L118 200" stroke="#263238" stroke-width="7" fill="none"/>
+  <ellipse cx="82" cy="204" rx="14" ry="5" fill="#C0392B"/>
+  <ellipse cx="122" cy="204" rx="14" ry="5" fill="#C0392B"/>
+  <!-- celana pendek cokelat -->
+  <path d="M80 138 h42 l4 34 h-20 l-5-16 -5 16 h-20 z" fill="#6D4C2F"/>
+  <!-- badan baju teal -->
+  <path d="M78 92 q23-10 46 0 l6 50 q-29 8-58 0 z" fill="#0F766E"/>
+  <path d="M78 92 q23-10 46 0 l2 14 q-25-9-50 0 z" fill="#0B5A54"/>
+  <!-- lengan kiri turun -->
+  <path d="M80 100 Q58 118 54 142" stroke="#263238" stroke-width="7" fill="none"/>
+  <circle cx="54" cy="146" r="7" fill="#FFE0B2"/>
+  <!-- lengan kanan melambai -->
+  <path d="M122 100 Q146 84 152 58" stroke="#263238" stroke-width="7" fill="none"/>
+  <circle cx="154" cy="52" r="8" fill="#FFE0B2"/>
+  <path d="M164 40 q6-8 2-16 M172 52 q10-4 12-14" stroke="#F2B705" stroke-width="4" fill="none"/>
+  <!-- kepala krem bulat besar -->
+  <circle cx="101" cy="58" r="34" fill="#FFE8C7"/>
+  <!-- rambut hitam pendek -->
+  <path d="M70 48 q4-22 31-24 q27 2 31 24 q-10-12-31-12 q-21 0-31 12z" fill="#212121"/>
+  <!-- mata besar + alis tebal -->
+  <path d="M80 54 q7-5 14 0 M108 54 q7-5 14 0" stroke="#212121" stroke-width="5" fill="none"/>
+  <circle cx="87" cy="64" r="5.5" fill="#212121"/><circle cx="89" cy="62" r="1.8" fill="#fff"/>
+  <circle cx="115" cy="64" r="5.5" fill="#212121"/><circle cx="117" cy="62" r="1.8" fill="#fff"/>
+  <!-- hidung + senyum + pipi -->
+  <path d="M101 68 q3 4 0 7" stroke="#D89B5A" stroke-width="3" fill="none"/>
+  <path d="M88 80 q13 10 26 0" stroke="#212121" stroke-width="4" fill="none"/>
+  <circle cx="76" cy="76" r="6" fill="#FFAB91" opacity=".65"/>
+  <circle cx="126" cy="76" r="6" fill="#FFAB91" opacity=".65"/>
+  <!-- caping jerami -->
+  <path d="M101 2 L160 44 Q101 30 42 44 Z" fill="#E8C96A"/>
+  <path d="M101 2 L160 44 Q101 30 42 44 Z" fill="none" stroke="#B8933C" stroke-width="3"/>
+  <path d="M101 8 L138 40 M101 8 L64 40 M101 8 L101 36" stroke="#C9A44A" stroke-width="2.5" fill="none"/>
+  <path d="M42 44 Q101 30 160 44" stroke="#B8933C" stroke-width="4" fill="none"/>
+</g></svg>
+<div style="position:absolute;bottom:6px;left:-30px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="104" height="104" fill="none" stroke="#263238" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 34 L38 16 M78 34 L62 16"/>
+<path d="M14 34 h72 l-7 44 q-1 8-9 8 h-40 q-8 0-9-8z" fill="#FFD54F"/>
+<path d="M30 48 v24 M50 48 v24 M70 48 v24" stroke="#6D4C2F"/>
+<circle cx="50" cy="26" r="9" fill="#C0392B" stroke="none"/>
+<path d="M50 17 q2-7 9-8" stroke="#2E7D32"/></svg></div>
+</div></div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" preserveAspectRatio="none" style="display:block;width:100%;height:130px;opacity:1">
+<path d="M0 58.5 Q 216.0 13.0 456.0 54.6 T 864.0 49.4 T 1200 58.5 V130 H0 Z" fill="#FFD54F"/>
+<path d="M0 80.6 Q 264.0 39.0 540.0 78.0 T 960.0 71.5 T 1200 80.6 V130 H0 Z" fill="#8BC34A"/>
+<path d="M0 104.0 Q 300.0 67.60000000000001 600.0 101.4 T 1200 104.0 V130 H0 Z" fill="#2E7D32"/>
+</svg>
+</header>
+<section id="produk"><div class="wrap" style="position:relative">
+<div class="stempel" style="right:4px;top:-30px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="108" height="108" style="transform:rotate(-10deg)">
+<circle cx="60" cy="60" r="55" fill="none" stroke="#C0392B" stroke-width="3.5" stroke-dasharray="7 4"/>
+<circle cx="60" cy="60" r="45" fill="none" stroke="#C0392B" stroke-width="2"/>
+<text x="60" y="58" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="15" fill="#C0392B" letter-spacing="1"><tspan x="60" dy="0">UMKM</tspan><tspan x="60" dy="17">INDONESIA</tspan></text>
+<text x="60" y="92" text-anchor="middle" font-size="13" fill="#C0392B">★ ★ ★</text></svg></div>
+<h2 class="sec-title">Produk Terlaris 🏆</h2>
+<p class="sec-sub">Klik <b>Beli Sekarang</b> — chat WhatsApp terbuka otomatis berisi nama produknya.</p>
+<div class="grid g3"><div class="card reveal" style="overflow:hidden">
+<!-- GANTI: foto produk (ganti kotak emoji ini dengan <img src="foto.jpg">) -->
+<div style="background:#FCE4EC;height:150px;display:flex;align-items:center;justify-content:center;position:relative">
+<span style="font-size:64px">🛍️</span><span class="badge" style="position:absolute;top:12px;left:12px">-41%</span></div>
+<div style="padding:18px">
+<!-- GANTI: nama & harga produk -->
+<h3 style="font-size:17.5px">Keripik Singkong Balado 250g</h3>
+<p style="margin:6px 0 14px"><span class="coret">Rp49.000</span> <span class="price" style="font-size:21px;color:#2E7D32">Rp29.000</span></p>
+<a class="btn" style="width:100%;justify-content:center;padding:11px" href="https://wa.me/6281234567890?text=Halo!%20Saya%20mau%20beli%20Keripik%20Singkong%20Balado%20250g%20(Rp29.000)" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="20" height="20" fill="#fff"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.6c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.8-1.2-4.3C7.8 11.1 11.5 7.4 16 7.4s8.2 3.7 8.2 8.2-3.7 9-8.2 9zm4.5-6.7c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-2-1.2-.7-.7-1.2-1.5-1.4-1.7-.1-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg> Beli Sekarang</a>
+</div></div><div class="card reveal" style="overflow:hidden">
+<!-- GANTI: foto produk (ganti kotak emoji ini dengan <img src="foto.jpg">) -->
+<div style="background:#EFEBE9;height:150px;display:flex;align-items:center;justify-content:center;position:relative">
+<span style="font-size:64px">🛍️</span><span class="badge" style="position:absolute;top:12px;left:12px">-31%</span></div>
+<div style="padding:18px">
+<!-- GANTI: nama & harga produk -->
+<h3 style="font-size:17.5px">Kopi Robusta Lampung 200g</h3>
+<p style="margin:6px 0 14px"><span class="coret">Rp85.000</span> <span class="price" style="font-size:21px;color:#2E7D32">Rp59.000</span></p>
+<a class="btn" style="width:100%;justify-content:center;padding:11px" href="https://wa.me/6281234567890?text=Halo!%20Saya%20mau%20beli%20Kopi%20Robusta%20Lampung%20200g%20(Rp59.000)" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="20" height="20" fill="#fff"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.6c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.8-1.2-4.3C7.8 11.1 11.5 7.4 16 7.4s8.2 3.7 8.2 8.2-3.7 9-8.2 9zm4.5-6.7c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-2-1.2-.7-.7-1.2-1.5-1.4-1.7-.1-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg> Beli Sekarang</a>
+</div></div><div class="card reveal" style="overflow:hidden">
+<!-- GANTI: foto produk (ganti kotak emoji ini dengan <img src="foto.jpg">) -->
+<div style="background:#FFF8E1;height:150px;display:flex;align-items:center;justify-content:center;position:relative">
+<span style="font-size:64px">🛍️</span><span class="badge" style="position:absolute;top:12px;left:12px">-34%</span></div>
+<div style="padding:18px">
+<!-- GANTI: nama & harga produk -->
+<h3 style="font-size:17.5px">Madu Hutan Sumbawa 350ml</h3>
+<p style="margin:6px 0 14px"><span class="coret">Rp150.000</span> <span class="price" style="font-size:21px;color:#2E7D32">Rp99.000</span></p>
+<a class="btn" style="width:100%;justify-content:center;padding:11px" href="https://wa.me/6281234567890?text=Halo!%20Saya%20mau%20beli%20Madu%20Hutan%20Sumbawa%20350ml%20(Rp99.000)" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="20" height="20" fill="#fff"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.6c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.8-1.2-4.3C7.8 11.1 11.5 7.4 16 7.4s8.2 3.7 8.2 8.2-3.7 9-8.2 9zm4.5-6.7c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-2-1.2-.7-.7-1.2-1.5-1.4-1.7-.1-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg> Beli Sekarang</a>
+</div></div><div class="card reveal" style="overflow:hidden">
+<!-- GANTI: foto produk (ganti kotak emoji ini dengan <img src="foto.jpg">) -->
+<div style="background:#FBE9E7;height:150px;display:flex;align-items:center;justify-content:center;position:relative">
+<span style="font-size:64px">🛍️</span><span class="badge" style="position:absolute;top:12px;left:12px">-37%</span></div>
+<div style="padding:18px">
+<!-- GANTI: nama & harga produk -->
+<h3 style="font-size:17.5px">Sambal Bawang Botol 150g</h3>
+<p style="margin:6px 0 14px"><span class="coret">Rp35.000</span> <span class="price" style="font-size:21px;color:#2E7D32">Rp22.000</span></p>
+<a class="btn" style="width:100%;justify-content:center;padding:11px" href="https://wa.me/6281234567890?text=Halo!%20Saya%20mau%20beli%20Sambal%20Bawang%20Botol%20150g%20(Rp22.000)" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="20" height="20" fill="#fff"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.6c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.8-1.2-4.3C7.8 11.1 11.5 7.4 16 7.4s8.2 3.7 8.2 8.2-3.7 9-8.2 9zm4.5-6.7c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-2-1.2-.7-.7-1.2-1.5-1.4-1.7-.1-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg> Beli Sekarang</a>
+</div></div><div class="card reveal" style="overflow:hidden">
+<!-- GANTI: foto produk (ganti kotak emoji ini dengan <img src="foto.jpg">) -->
+<div style="background:#E8F5E9;height:150px;display:flex;align-items:center;justify-content:center;position:relative">
+<span style="font-size:64px">🛍️</span><span class="badge" style="position:absolute;top:12px;left:12px">-18%</span></div>
+<div style="padding:18px">
+<!-- GANTI: nama & harga produk -->
+<h3 style="font-size:17.5px">Beras Organik 5kg</h3>
+<p style="margin:6px 0 14px"><span class="coret">Rp95.000</span> <span class="price" style="font-size:21px;color:#2E7D32">Rp78.000</span></p>
+<a class="btn" style="width:100%;justify-content:center;padding:11px" href="https://wa.me/6281234567890?text=Halo!%20Saya%20mau%20beli%20Beras%20Organik%205kg%20(Rp78.000)" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="20" height="20" fill="#fff"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.6c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.8-1.2-4.3C7.8 11.1 11.5 7.4 16 7.4s8.2 3.7 8.2 8.2-3.7 9-8.2 9zm4.5-6.7c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-2-1.2-.7-.7-1.2-1.5-1.4-1.7-.1-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg> Beli Sekarang</a>
+</div></div><div class="card reveal" style="overflow:hidden">
+<!-- GANTI: foto produk (ganti kotak emoji ini dengan <img src="foto.jpg">) -->
+<div style="background:#FFF3E0;height:150px;display:flex;align-items:center;justify-content:center;position:relative">
+<span style="font-size:64px">🛍️</span><span class="badge" style="position:absolute;top:12px;left:12px">-29%</span></div>
+<div style="padding:18px">
+<!-- GANTI: nama & harga produk -->
+<h3 style="font-size:17.5px">Gula Aren Organik 500g</h3>
+<p style="margin:6px 0 14px"><span class="coret">Rp45.000</span> <span class="price" style="font-size:21px;color:#2E7D32">Rp32.000</span></p>
+<a class="btn" style="width:100%;justify-content:center;padding:11px" href="https://wa.me/6281234567890?text=Halo!%20Saya%20mau%20beli%20Gula%20Aren%20Organik%20500g%20(Rp32.000)" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="20" height="20" fill="#fff"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.6c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.8-1.2-4.3C7.8 11.1 11.5 7.4 16 7.4s8.2 3.7 8.2 8.2-3.7 9-8.2 9zm4.5-6.7c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-2-1.2-.7-.7-1.2-1.5-1.4-1.7-.1-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg> Beli Sekarang</a>
+</div></div></div>
+</div></section>
+<section class="kertas" style="background:#FFF3D6">
+<div class="wrap">
+<h2 class="sec-title">Cara Pesan, Gampang!</h2><p class="sec-sub">Tiga langkah, selesai.</p>
+<div class="grid g3" style="text-align:center">
+<div class="card reveal" style="padding:28px"><p style="font-size:42px">👆</p><h3>1. Klik Beli</h3><p>Pilih produk, klik tombolnya.</p></div>
+<div class="card reveal" style="padding:28px"><p style="font-size:42px">💬</p><h3>2. Chat Admin</h3><p>Konfirmasi alamat & pembayaran di WhatsApp.</p></div>
+<div class="card reveal" style="padding:28px"><p style="font-size:42px">📦</p><h3>3. Paket Meluncur</h3><p>Dikirim hari yang sama, resi dibagikan.</p></div>
+</div></div></section>
+<footer>
+<div class="wrap">
+<p class="brand">🌾 Toko Berkah Hasil Bumi</p>
+<!-- GANTI: alamat & jam buka -->
+<p style="margin:8px 0 16px">Jl. Raya Sawah Indah No. 12, Indonesia · Buka setiap hari 08.00–21.00</p>
+<p style="font-size:13px;opacity:.75">Dibuat dengan <b>SawahWeb</b> by Dunia Stickman 🌾</p>
+</div></footer>
+<!-- GANTI: nomor WhatsApp Anda (format 628xxxxxxxxxx) di semua tombol wa.me -->
+<a class="wa-float" href="https://wa.me/6281234567890?text=Halo!%20Saya%20mau%20bertanya" target="_blank" aria-label="Chat WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="34" height="34" fill="#fff"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.6c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.8-1.2-4.3C7.8 11.1 11.5 7.4 16 7.4s8.2 3.7 8.2 8.2-3.7 9-8.2 9zm4.5-6.7c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-2-1.2-.7-.7-1.2-1.5-1.4-1.7-.1-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
