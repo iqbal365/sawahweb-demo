@@ -32,6 +32,7 @@
   <p>Foto Anda bernama apa pun — misalnya <b>spatula.jpg</b> — biar alat ini yang menyesuaikan namanya.</p>
 </header>
 <main>
+<div class="kartu" style="background:#FFF3CD"><h2>🔒 Ini Versi Demo Terbatas</h2><p>Di demo ini alat hanya membuka <b>2 slot contoh</b> template kuliner, supaya Anda bisa membuktikan caranya. <b>Paket lengkap Rp49.000</b> membuka alat penuh: semua slot kelima template (29 foto). <a href="https://lynk.id/iqbal1256ardian/oj59oe0m1m8y"><b>Beli paket lengkap →</b></a></p></div>
   <div class="kartu">
     <h2>Kenapa nama file contohnya “keripik.jpg”?</h2>
     <p>Nama file itu cuma <b>label slot</b> — seperti label di rak. Pengunjung website <b>tidak melihat</b> nama file, mereka hanya melihat fotonya. Jadi foto spatula Anda boleh saja masuk slot <code>produk-keripik.jpg</code>, tampilannya tetap foto spatula. Tapi kalau terasa aneh, ada dua cara rapi di bawah ini — alat ini cara paling gampangnya.</p>
@@ -84,18 +85,10 @@
 <script>
 // Daftar slot foto per template (nama file = label slot di folder img/)
 var SLOT = {
-  "1-kuliner-warung-makan": ["menu-bakso.jpg","menu-mie-ayam.jpg","menu-nasi-goreng.jpg","menu-sate.jpg","menu-es-teh.jpg","menu-keripik.jpg"],
-  "2-toko-online": ["produk-keripik.jpg","produk-kopi.jpg","produk-madu.jpg","produk-sambal.jpg","produk-tas.jpg","produk-kaos.jpg"],
-  "3-jasa-barbershop": ["layanan-potong.jpg","layanan-cukur.jpg","layanan-styling.jpg","layanan-keramas.jpg","galeri-1.jpg","galeri-2.jpg","galeri-3.jpg"],
-  "4-undangan-pernikahan": ["galeri-1.jpg","galeri-2.jpg","galeri-3.jpg","galeri-4.jpg"],
-  "5-portofolio-kreator": ["karya-1.jpg","karya-2.jpg","karya-3.jpg","karya-4.jpg","karya-5.jpg","karya-6.jpg"]
+  "1-kuliner-warung-makan": ["menu-bakso.jpg","menu-keripik.jpg"]
 };
 var NAMA_TEMPLATE = {
-  "1-kuliner-warung-makan": "1 — Kuliner / Warung Makan",
-  "2-toko-online": "2 — Toko Online",
-  "3-jasa-barbershop": "3 — Barbershop / Jasa",
-  "4-undangan-pernikahan": "4 — Undangan Pernikahan",
-  "5-portofolio-kreator": "5 — Portofolio Kreator"
+  "1-kuliner-warung-makan": "1 — Kuliner / Warung Makan (DEMO: 2 slot contoh)"
 };
 
 // Fungsi murni (diuji terpisah): nama unduhan selalu nama slot yang dipilih,
