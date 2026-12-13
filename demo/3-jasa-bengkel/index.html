@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- GANTI: judul tab browser -->
+<title>Bengkel Motor Tono Jaya — Servis Jujur Bergaransi</title>
+<meta name="description" content="Bengkel motor: servis rutin, tune up, booking online via WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',sans-serif;color:#263238;background:#FFF8E7;line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.display{font-family:'Fredoka',sans-serif;line-height:1.15}
+.hand{font-family:'Caveat',cursive}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:9px;background:#25D366;color:#fff;font-weight:800;
+ padding:14px 26px;border-radius:999px;text-decoration:none;box-shadow:0 5px 0 #128C4B;transition:.15s;border:none;cursor:pointer;font-size:16px}
+.btn:hover{transform:translateY(-2px) rotate(-.5deg);box-shadow:0 7px 0 #128C4B}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #128C4B}
+.btn-gabah{background:#F2B705;color:#4A3200;box-shadow:0 5px 0 #B8860B}
+.btn-gabah:hover{box-shadow:0 7px 0 #B8860B}
+.badge{display:inline-block;background:#C0392B;color:#fff;font-weight:800;font-size:12px;letter-spacing:1px;
+ padding:5px 13px;border-radius:999px;transform:rotate(-2deg)}
+.card{background:#fff;border:2.5px solid #263238;border-radius:22px;box-shadow:6px 6px 0 rgba(38,50,56,.14);
+ transition:.18s}
+.card:hover{transform:translateY(-4px) rotate(-.4deg)}
+.wave{display:block;width:100%}
+section{padding:64px 0}
+.sec-title{font-size:clamp(28px,5vw,42px);text-align:center;margin-bottom:8px}
+.sec-sub{text-align:center;color:#6D4C2F;max-width:560px;margin:0 auto 38px}
+.grid{display:grid;gap:22px}
+@media(min-width:760px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+.price{font-family:'Fredoka';font-weight:700}
+.coret{text-decoration:line-through;color:#9E9E9E;font-size:.85em}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:50;background:#25D366;width:62px;height:62px;border-radius:50%;
+ display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.3);animation:goyang 2.4s ease-in-out infinite}
+@keyframes goyang{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(5deg) scale(1.06)}}
+.reveal{opacity:0;transform:translateY(26px);transition:.6s}
+.reveal.on{opacity:1;transform:none}
+footer{background:#1B4D2E;color:#E8F5E9;padding:44px 0 30px;text-align:center}
+footer .brand{font-family:'Fredoka';font-size:20px;color:#FFD54F}
+.stempel{position:absolute;opacity:.9;pointer-events:none}
+.kertas{background-image:radial-gradient(rgba(109,76,47,.07) 1px,transparent 1px);background-size:22px 22px}
+</style>
+</head>
+<body>
+
+<header style="background:#263238;color:#FFF8E7;position:relative;overflow:hidden">
+<div class="wrap" style="padding:54px 20px 8px;display:flex;flex-wrap:wrap;gap:24px;align-items:center">
+<div style="flex:1 1 340px">
+<span class="badge" style="background:#F2B705;color:#4A3200">🔧 MEKANIK BERPENGALAMAN 15 TAHUN</span>
+<!-- GANTI: nama bengkel Anda -->
+<h1 style="font-size:clamp(36px,7vw,58px);margin:14px 0 6px">Bengkel Motor<br><span style="color:#FFD54F">Tono Jaya</span></h1>
+<p class="hand" style="font-size:27px;color:#A5D6A7;transform:rotate(-1.5deg)">motor sehat, dompet tetap aman~</p>
+<p style="margin:14px 0 24px;max-width:460px;opacity:.92">Servis jujur, harga transparan, sparepart bergaransi. Booking dulu biar tidak antre!</p>
+<a class="btn" href="#booking"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="26" height="26" fill="#fff"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.6c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.8-1.2-4.3C7.8 11.1 11.5 7.4 16 7.4s8.2 3.7 8.2 8.2-3.7 9-8.2 9zm4.5-6.7c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-2-1.2-.7-.7-1.2-1.5-1.4-1.7-.1-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg> Booking Servis</a>
+</div>
+<div style="flex:0 1 290px;margin:0 auto;position:relative">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="250" height="275" role="img" aria-label="Tono maskot SawahWeb">
+<g stroke-linecap="round" stroke-linejoin="round">
+  <!-- kaki + sandal jepit -->
+  <path d="M92 168 L86 200" stroke="#263238" stroke-width="7" fill="none"/>
+  <path d="M110 168 L118 200" stroke="#263238" stroke-width="7" fill="none"/>
+  <ellipse cx="82" cy="204" rx="14" ry="5" fill="#C0392B"/>
+  <ellipse cx="122" cy="204" rx="14" ry="5" fill="#C0392B"/>
+  <!-- celana pendek cokelat -->
+  <path d="M80 138 h42 l4 34 h-20 l-5-16 -5 16 h-20 z" fill="#6D4C2F"/>
+  <!-- badan baju teal -->
+  <path d="M78 92 q23-10 46 0 l6 50 q-29 8-58 0 z" fill="#0F766E"/>
+  <path d="M78 92 q23-10 46 0 l2 14 q-25-9-50 0 z" fill="#0B5A54"/>
+  <!-- lengan kiri turun -->
+  <path d="M80 100 Q58 118 54 142" stroke="#263238" stroke-width="7" fill="none"/>
+  <circle cx="54" cy="146" r="7" fill="#FFE0B2"/>
+  <!-- lengan kanan melambai -->
+  <path d="M122 100 Q146 84 152 58" stroke="#263238" stroke-width="7" fill="none"/>
+  <circle cx="154" cy="52" r="8" fill="#FFE0B2"/>
+  <path d="M164 40 q6-8 2-16 M172 52 q10-4 12-14" stroke="#F2B705" stroke-width="4" fill="none"/>
+  <!-- kepala krem bulat besar -->
+  <circle cx="101" cy="58" r="34" fill="#FFE8C7"/>
+  <!-- rambut hitam pendek -->
+  <path d="M70 48 q4-22 31-24 q27 2 31 24 q-10-12-31-12 q-21 0-31 12z" fill="#212121"/>
+  <!-- mata besar + alis tebal -->
+  <path d="M80 54 q7-5 14 0 M108 54 q7-5 14 0" stroke="#212121" stroke-width="5" fill="none"/>
+  <circle cx="87" cy="64" r="5.5" fill="#212121"/><circle cx="89" cy="62" r="1.8" fill="#fff"/>
+  <circle cx="115" cy="64" r="5.5" fill="#212121"/><circle cx="117" cy="62" r="1.8" fill="#fff"/>
+  <!-- hidung + senyum + pipi -->
+  <path d="M101 68 q3 4 0 7" stroke="#D89B5A" stroke-width="3" fill="none"/>
+  <path d="M88 80 q13 10 26 0" stroke="#212121" stroke-width="4" fill="none"/>
+  <circle cx="76" cy="76" r="6" fill="#FFAB91" opacity=".65"/>
+  <circle cx="126" cy="76" r="6" fill="#FFAB91" opacity=".65"/>
+  <!-- caping jerami -->
+  <path d="M101 2 L160 44 Q101 30 42 44 Z" fill="#E8C96A"/>
+  <path d="M101 2 L160 44 Q101 30 42 44 Z" fill="none" stroke="#B8933C" stroke-width="3"/>
+  <path d="M101 8 L138 40 M101 8 L64 40 M101 8 L101 36" stroke="#C9A44A" stroke-width="2.5" fill="none"/>
+  <path d="M42 44 Q101 30 160 44" stroke="#B8933C" stroke-width="4" fill="none"/>
+</g></svg>
+<div style="position:absolute;top:0;right:-18px;background:#FFF8E7;border-radius:50%;padding:8px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="84" height="84" fill="none" stroke="#263238" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M64 14 a20 20 0 1 0 14 30 L40 82 a10 10 0 0 1-14-14 L64 30" fill="#CFD8DC"/>
+<circle cx="33" cy="75" r="4" fill="#263238" stroke="none"/>
+<path d="M78 66 l10 10 M84 60 l8 8" stroke="#F2B705" stroke-width="6"/></svg></div>
+</div></div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" preserveAspectRatio="none" style="display:block;width:100%;height:110px;opacity:1">
+<path d="M0 49.5 Q 216.0 11.0 456.0 46.199999999999996 T 864.0 41.8 T 1200 49.5 V110 H0 Z" fill="#F2B705"/>
+<path d="M0 68.2 Q 264.0 33.0 540.0 66.0 T 960.0 60.50000000000001 T 1200 68.2 V110 H0 Z" fill="#0F766E"/>
+<path d="M0 88.0 Q 300.0 57.2 600.0 85.8 T 1200 88.0 V110 H0 Z" fill="#1B4D2E"/>
+</svg>
+</header>
+<section><div class="wrap">
+<div class="grid g3" style="text-align:center;margin-bottom:8px">
+<div class="reveal"><p class="display" style="font-size:40px;color:#2E7D32">12rb+</p><p>Motor ditangani</p></div>
+<div class="reveal"><p class="display" style="font-size:40px;color:#2E7D32">4,9★</p><p>Rating pelanggan</p></div>
+<div class="reveal"><p class="display" style="font-size:40px;color:#2E7D32">30 mnt</p><p>Servis rutin selesai</p></div>
+</div></div></section>
+<section class="kertas" style="background:#FFF3D6;padding-top:52px"><div class="wrap" style="position:relative">
+<div class="stempel" style="right:4px;top:-28px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="104" height="104" style="transform:rotate(-10deg)">
+<circle cx="60" cy="60" r="55" fill="none" stroke="#0F766E" stroke-width="3.5" stroke-dasharray="7 4"/>
+<circle cx="60" cy="60" r="45" fill="none" stroke="#0F766E" stroke-width="2"/>
+<text x="60" y="66" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="15" fill="#0F766E" letter-spacing="1"><tspan x="60" dy="0">GARANSI\nRESMI</tspan></text>
+<text x="60" y="92" text-anchor="middle" font-size="13" fill="#0F766E">★ ★ ★</text></svg></div>
+<h2 class="sec-title">Layanan & Harga 🔩</h2>
+<p class="sec-sub">Harga jelas di depan, tidak ada biaya siluman.</p>
+<div class="grid g2"><div class="card reveal" style="padding:24px">
+<!-- GANTI: layanan & harga Anda -->
+<h3 style="font-size:19px">Servis Rutin + Ganti Oli</h3>
+<p class="price" style="color:#0F766E;font-size:19px;margin:4px 0">Mulai Rp75.000</p>
+<p style="color:#6D4C2F;font-size:14.5px">Oli mesin, cek rem, rantai, lampu, tekanan ban.</p></div><div class="card reveal" style="padding:24px">
+<!-- GANTI: layanan & harga Anda -->
+<h3 style="font-size:19px">Tune Up Injeksi</h3>
+<p class="price" style="color:#0F766E;font-size:19px;margin:4px 0">Mulai Rp120.000</p>
+<p style="color:#6D4C2F;font-size:14.5px">Bersihkan throttle body & injektor, reset ECU.</p></div><div class="card reveal" style="padding:24px">
+<!-- GANTI: layanan & harga Anda -->
+<h3 style="font-size:19px">Ganti Ban + Nitrogen</h3>
+<p class="price" style="color:#0F766E;font-size:19px;margin:4px 0">Mulai Rp25.000</p>
+<p style="color:#6D4C2F;font-size:14.5px">Ban tubeless semua ukuran, isi nitrogen gratis.</p></div><div class="card reveal" style="padding:24px">
+<!-- GANTI: layanan & harga Anda -->
+<h3 style="font-size:19px">Kelistrikan & Aki</h3>
+<p class="price" style="color:#0F766E;font-size:19px;margin:4px 0">Mulai Rp50.000</p>
+<p style="color:#6D4C2F;font-size:14.5px">Cek aki, kiprok, lampu LED, klakson.</p></div><div class="card reveal" style="padding:24px">
+<!-- GANTI: layanan & harga Anda -->
+<h3 style="font-size:19px">Overhaul Mesin</h3>
+<p class="price" style="color:#0F766E;font-size:19px;margin:4px 0">Mulai Rp650.000</p>
+<p style="color:#6D4C2F;font-size:14.5px">Turun mesin total, garansi 3 bulan.</p></div><div class="card reveal" style="padding:24px">
+<!-- GANTI: layanan & harga Anda -->
+<h3 style="font-size:19px">Antar-Jemput Motor</h3>
+<p class="price" style="color:#0F766E;font-size:19px;margin:4px 0">Gratis radius 3 km</p>
+<p style="color:#6D4C2F;font-size:14.5px">Motor mogok? Kami jemput, selesai kami antar.</p></div></div>
+</div></section>
+<section id="booking"><div class="wrap" style="max-width:640px">
+<h2 class="sec-title">Booking Servis 📅</h2>
+<p class="sec-sub">Isi form ini, terkirim rapi ke WhatsApp bengkel.</p>
+<form class="card reveal" style="padding:28px;display:grid;gap:14px" onsubmit="return kirimBooking(event)">
+<!-- GANTI: sesuaikan isian form dengan jasa Anda -->
+<label>Nama Anda<br><input id="bk-nama" required style="width:100%;padding:12px;border:2px solid #263238;border-radius:12px;font:inherit" placeholder="cth: Budi"></label>
+<label>Jenis motor<br><input id="bk-motor" required style="width:100%;padding:12px;border:2px solid #263238;border-radius:12px;font:inherit" placeholder="cth: Beat 2021"></label>
+<label>Layanan<br><select id="bk-layanan" style="width:100%;padding:12px;border:2px solid #263238;border-radius:12px;font:inherit;background:#fff">
+<option>Servis Rutin + Ganti Oli</option><option>Tune Up Injeksi</option><option>Ganti Ban</option><option>Kelistrikan & Aki</option><option>Lainnya / konsultasi dulu</option></select></label>
+<label>Tanggal & jam<br><input id="bk-waktu" type="datetime-local" required style="width:100%;padding:12px;border:2px solid #263238;border-radius:12px;font:inherit"></label>
+<button class="btn" type="submit" style="justify-content:center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="26" height="26" fill="#fff"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.6c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.8-1.2-4.3C7.8 11.1 11.5 7.4 16 7.4s8.2 3.7 8.2 8.2-3.7 9-8.2 9zm4.5-6.7c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-2-1.2-.7-.7-1.2-1.5-1.4-1.7-.1-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg> Kirim Booking via WhatsApp</button>
+</form></div></section>
+<footer>
+<div class="wrap">
+<p class="brand">🌾 Bengkel Motor Tono Jaya</p>
+<!-- GANTI: alamat & jam buka -->
+<p style="margin:8px 0 16px">Jl. Raya Sawah Indah No. 12, Indonesia · Buka setiap hari 08.00–21.00</p>
+<p style="font-size:13px;opacity:.75">Dibuat dengan <b>SawahWeb</b> by Dunia Stickman 🌾</p>
+</div></footer>
+<!-- GANTI: nomor WhatsApp Anda (format 628xxxxxxxxxx) di semua tombol wa.me -->
+<a class="wa-float" href="https://wa.me/6281234567890?text=Halo!%20Saya%20mau%20bertanya" target="_blank" aria-label="Chat WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="34" height="34" fill="#fff"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.6c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.8-1.2-4.3C7.8 11.1 11.5 7.4 16 7.4s8.2 3.7 8.2 8.2-3.7 9-8.2 9zm4.5-6.7c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-2-1.2-.7-.7-1.2-1.5-1.4-1.7-.1-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script><script>
+function kirimBooking(e){e.preventDefault();
+var t='Halo Bengkel Tono Jaya! Saya mau booking servis.%0A'
++'Nama: '+encodeURIComponent(document.getElementById('bk-nama').value)+'%0A'
++'Motor: '+encodeURIComponent(document.getElementById('bk-motor').value)+'%0A'
++'Layanan: '+encodeURIComponent(document.getElementById('bk-layanan').value)+'%0A'
++'Waktu: '+encodeURIComponent(document.getElementById('bk-waktu').value.replace('T',' jam '));
+window.open('https://wa.me/6281234567890?text='+t,'_blank');return false;}
+</script>
+</body>
+</html>
