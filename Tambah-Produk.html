@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tambah Produk SawahWeb — Etalase Tanpa Batas</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#FFF8E7;color:#263238;line-height:1.55}
+header{background:#1B4D2E;color:#FFF8E7;padding:30px 20px;text-align:center}header h1{margin:0 0 6px;font-size:clamp(28px,6vw,44px)}
+main{max-width:820px;margin:auto;padding:20px 16px 52px}.kartu{background:#fff;border:2.5px solid #263238;border-radius:20px;box-shadow:5px 5px 0 rgba(38,50,56,.15);padding:22px;margin:18px 0}
+label{display:block;font-weight:800;margin:14px 0 6px}input,select,textarea{width:100%;padding:12px;border:2px solid #B9C9B4;border-radius:12px;font:inherit;background:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.aksi{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+button{flex:1 1 160px;padding:14px;border:2.5px solid #263238;border-radius:999px;font:inherit;font-weight:800;cursor:pointer;background:#fff}
+.utama{background:#2E7D32;color:#fff}.bahaya{background:#FBE9E7;color:#C0392B}button:disabled{opacity:.45;cursor:not-allowed}
+.note{background:#FFF3CD;border:2px dashed #B8860B;border-radius:14px;padding:14px 16px}.status{font-weight:800;color:#2E7D32}
+code{background:#FFF3D6;padding:1px 7px;border-radius:7px}@media(max-width:620px){.grid{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>🔒 DEMO Tambah Produk SawahWeb</h1><p>Etalase custom, demo dibatasi maks 8 item per etalase; paket lengkap <b>tanpa batas</b>.</p></header>
+<main>
+<div class="kartu"><h2>Cara paling mudah: langsung di website</h2>
+<p>Buka file <code>index.html</code> template Anda di HP/laptop, lalu klik tombol besar <b>⚙️ Kelola Produk</b> — cukup tombol, tidak perlu mengetik apa pun. Tambah item, tambah kategori/etalase (Minuman, Promo, Paket…), ganti judul etalase, urutkan, hapus — langsung tampil dan tersimpan di browser. Setelah website online, pengunjung tidak melihat tombol ini.</p>
+<div class="note"><b>Batas jujur website statis:</b> perubahan browser hanya tampil di perangkat itu. Untuk semua pengunjung, klik <b>Unduh index.html Siap Publish</b> di panel Kelola, lalu upload file itu menggantikan index.html lama. Alat di bawah adalah pendamping untuk mengedit file index.html dari luar.</div></div>
+
+<div class="kartu"><h2>Alat pendamping: edit file index.html</h2>
+<label>1. Pilih file index.html template SawahWeb v5</label>
+<input id="fileIndex" type="file" accept=".html,text/html">
+<label>2. Etalase</label><select id="dataset" disabled></select>
+<label>Judul etalase</label><input id="judul" placeholder="cth: Menu Andalan 🍜">
+<div class="aksi"><button id="judulSimpan" disabled>💾 Simpan Judul</button></div>
+<label>Kategori yang ada</label><select id="kategoriAda" disabled></select>
+<label>Nama kategori baru / pengganti</label><input id="kategoriBaru" placeholder="cth: Minuman, Promo, Paket">
+<div class="aksi">
+<button class="utama" id="kategoriTambah" disabled>➕ Tambah Kategori</button>
+<button id="kategoriGanti" disabled>✏️ Ganti Nama Kategori</button>
+<button id="kategoriNaik" disabled>⬆️ Naik</button><button id="kategoriTurun" disabled>⬇️ Turun</button>
+<button class="bahaya" id="kategoriHapus" disabled>🗑️ Hapus Kategori</button>
+</div>
+<label>3. Item</label><select id="item" disabled></select>
+<div class="grid">
+<div><label>Nama *</label><input id="nama" placeholder="cth: Spatula Kayu"></div>
+<div><label>Masuk kategori</label><select id="kategori"></select></div>
+<div><label>Harga (boleh kosong)</label><input id="harga" type="number" min="0" placeholder="25000"></div>
+<div><label>Harga coret (boleh kosong)</label><input id="coret" type="number" min="0" placeholder="49000"></div>
+<div><label>Badge (boleh kosong)</label><input id="badge" placeholder="BARU"></div>
+<div><label>Foto di img/ atau URL</label><input id="foto" placeholder="img/spatula.jpg"></div>
+</div>
+<label>Upload foto baru (ditanam ke index.html, otomatis diperkecil)</label>
+<input id="upload" type="file" accept="image/*">
+<label>Deskripsi</label><textarea id="deskripsi" rows="3"></textarea>
+<div class="aksi">
+<button class="utama" id="simpan" disabled>💾 Simpan Item</button>
+<button id="baru" disabled>➕ Item Baru</button>
+<button id="naik" disabled>⬆️ Naik</button><button id="turun" disabled>⬇️ Turun</button>
+<button class="bahaya" id="hapus" disabled>🗑️ Hapus</button>
+</div>
+<div class="aksi">
+<button class="utama" id="unduh" disabled>⬇️ Unduh index.html Siap Publish</button>
+<button id="export" disabled>Export Data JSON</button>
+</div>
+<p class="status" id="status">Pilih index.html untuk mulai.</p>
+<p>Setelah unduh, ganti index.html lama dengan file baru. Foto berformat <code>img/nama.jpg</code> tetap perlu ada di folder img/; foto yang di-upload lewat alat ini sudah tertanam di index.html.</p>
+</div>
+<p style="text-align:center">SawahWeb by Dunia Stickman 🌾</p>
+</main>
+<script>
+function parseDataEtalase(html){
+  const hasil={}; const pola=/\/\* DATA-ETALASE-MULAI:([A-Z]+) \*\/\s*const \1 = (\[[\s\S]*?\]);(?:\s*const \1_META = \{[\s\S]*?\};)?\s*\/\* DATA-ETALASE-SELESAI:\1 \*\//g;
+  let m; while((m=pola.exec(html))){ hasil[m[1]]=JSON.parse(m[2]); }
+  return hasil;
+}
+function parseMetaEtalase(html,data){
+  const hasil={}; const pola=/\/\* DATA-ETALASE-MULAI:([A-Z]+) \*\/[\s\S]*?const \1_META = (\{[\s\S]*?\});\s*\/\* DATA-ETALASE-SELESAI:\1 \*\//g;
+  let m; while((m=pola.exec(html))){ try{hasil[m[1]]=JSON.parse(m[2]);}catch(e){} }
+  Object.keys(data||{}).forEach(nama=>{
+    if(!hasil[nama])hasil[nama]={judul:"",kategori:[]};
+    if(!Array.isArray(hasil[nama].kategori))hasil[nama].kategori=[];
+    data[nama].forEach(x=>{const k=(x.kategori||"").trim();if(k&&!hasil[nama].kategori.includes(k))hasil[nama].kategori.push(k);});
+  });
+  return hasil;
+}
+function gantiDataEtalase(html,data,meta){
+  Object.keys(data).forEach(nama=>{
+    const pola=new RegExp("(\\/\\* DATA-ETALASE-MULAI:"+nama+" \\*\\/)[\\s\\S]*?(\\/\\* DATA-ETALASE-SELESAI:"+nama+" \\*\\/)");
+    const m=(meta&&meta[nama])||{judul:"",kategori:[]};
+    html=html.replace(pola,"$1\nconst "+nama+" = "+JSON.stringify(data[nama],null,2).replace(/</g,"\\u003c")+
+      ";\nconst "+nama+"_META = "+JSON.stringify(m,null,2).replace(/</g,"\\u003c")+";\n$2");
+  });
+  return html;
+}
+function unduh(nama,isi,tipe){
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([isi],{type:tipe}));
+  a.download=nama;document.body.appendChild(a);a.click();a.remove();
+}
+if(typeof document!=="undefined"){
+  const $=id=>document.getElementById(id);
+  let htmlAsli="",data={},meta={},idx=0;
+  const tombol=["dataset","item","simpan","baru","naik","turun","hapus","unduh","export","judulSimpan","kategoriAda","kategoriTambah","kategoriGanti","kategoriNaik","kategoriTurun","kategoriHapus"];
+  function aktif(){return data[$("dataset").value]||[];}
+  function metaAktif(){const n=$("dataset").value;if(!meta[n])meta[n]={judul:"",kategori:[]};return meta[n];}
+  function segarkanKategori(pilih){
+    const m=metaAktif(),ada=$("kategoriAda"),masuk=$("kategori");
+    const terpilih=pilih??ada.value;
+    ada.innerHTML=m.kategori.map(k=>`<option value="${k.replace(/"/g,"&quot;")}">${k.replace(/</g,"&lt;")} (${aktif().filter(x=>x.kategori===k).length} item)</option>`).join("")||'<option value="">— belum ada kategori —</option>';
+    if(m.kategori.includes(terpilih))ada.value=terpilih;
+    const kat=(aktif()[idx]||{}).kategori||"";
+    masuk.innerHTML='<option value="">Tanpa kategori</option>'+m.kategori.map(k=>`<option value="${k.replace(/"/g,"&quot;")}">${k.replace(/</g,"&lt;")}</option>`).join("");
+    masuk.value=m.kategori.includes(kat)?kat:"";
+    $("judul").value=m.judul||"";
+  }
+  function segarkan(pilih){
+    const arr=aktif(); idx=Math.max(0,Math.min(pilih??idx,arr.length-1));
+    $("item").innerHTML=arr.map((x,i)=>`<option value="${i}">${i+1}. ${String(x.nama||"Tanpa nama").replace(/</g,"&lt;")}</option>`).join("");
+    $("item").value=idx; const x=arr[idx]||{};
+    $("nama").value=x.nama||"";$("harga").value=x.harga??"";segarkanKategori();
+    $("coret").value=x.hargaCoret??"";$("badge").value=x.badge||"";
+    $("foto").value=(x.foto||"").startsWith("data:")?"":(x.foto||"");
+    $("deskripsi").value=x.deskripsi||"";
+    $("status").textContent=arr.length+" item di etalase "+$("dataset").value+". Tambah sebanyak apa pun.";
+  }
+  function baca(){
+    const lama=aktif()[idx]||{};
+    return {nama:$("nama").value.trim(),harga:$("harga").value?Number($("harga").value):"",
+      hargaCoret:$("coret").value?Number($("coret").value):"",deskripsi:$("deskripsi").value.trim(),
+      foto:$("foto").value.trim()||lama.foto||"img/placeholder.jpg",badge:$("badge").value.trim(),kategori:$("kategori").value};
+  }
+  $("fileIndex").onchange=e=>{
+    const f=e.target.files[0];if(!f)return;
+    f.text().then(t=>{
+      data=parseDataEtalase(t);meta=parseMetaEtalase(t,data);
+      if(!Object.keys(data).length){$("status").textContent="⚠️ File ini belum SawahWeb v5 / penanda data tidak ditemukan.";return;}
+      htmlAsli=t;$("dataset").innerHTML=Object.keys(data).map(k=>`<option>${k}</option>`).join("");
+      tombol.forEach(id=>$(id).disabled=false);segarkan(0);
+    });
+  };
+  $("judulSimpan").onclick=()=>{const j=$("judul").value.trim();if(!j){$("status").textContent="⚠️ Judul jangan kosong.";return;}
+    metaAktif().judul=j;segarkan(idx);$("status").textContent="✅ Judul etalase diganti. Unduh index.html untuk publish.";};
+  $("kategoriTambah").onclick=()=>{const n=$("kategoriBaru").value.trim(),m=metaAktif();
+    if(!n){$("status").textContent="⚠️ Tulis nama kategori baru dulu.";return;}
+    if(m.kategori.includes(n)){$("status").textContent="⚠️ Kategori sudah ada.";return;}
+    m.kategori.push(n);$("kategoriBaru").value="";segarkan(idx);segarkanKategori(n);
+    $("status").textContent="✅ Kategori "+n+" ditambah. Tambah item lalu pilih kategori itu.";};
+  $("kategoriGanti").onclick=()=>{const lama=$("kategoriAda").value,baru=$("kategoriBaru").value.trim(),m=metaAktif();
+    if(!lama||!baru){$("status").textContent="⚠️ Pilih kategori dan tulis nama penggantinya.";return;}
+    if(baru!==lama&&m.kategori.includes(baru)){$("status").textContent="⚠️ Kategori pengganti sudah ada.";return;}
+    m.kategori=m.kategori.map(k=>k===lama?baru:k);aktif().forEach(x=>{if(x.kategori===lama)x.kategori=baru;});
+    $("kategoriBaru").value="";segarkan(idx);segarkanKategori(baru);$("status").textContent="✅ Kategori diganti jadi "+baru+".";};
+  const geserKat=a=>{const m=metaAktif(),n=$("kategoriAda").value,i=m.kategori.indexOf(n),j=i+a;
+    if(i<0||j<0||j>=m.kategori.length)return;[m.kategori[i],m.kategori[j]]=[m.kategori[j],m.kategori[i]];
+    segarkan(idx);segarkanKategori(n);$("status").textContent="✅ Urutan kategori diubah.";};
+  $("kategoriNaik").onclick=()=>geserKat(-1);$("kategoriTurun").onclick=()=>geserKat(1);
+  const siaga={};
+  const duaKlik=(id,pesan,aksi)=>{if(siaga[id]){siaga[id]=false;aksi();return;}
+    siaga[id]=true;$("status").textContent="⚠️ "+pesan+" Klik tombol yang sama sekali lagi untuk melanjutkan.";
+    $("status").scrollIntoView({behavior:"smooth",block:"center"});
+    setTimeout(()=>siaga[id]=false,6000);};
+  $("kategoriHapus").onclick=()=>{const n=$("kategoriAda").value,m=metaAktif();
+    if(!n){$("status").textContent="⚠️ Belum ada kategori yang bisa dihapus.";return;}
+    duaKlik("kategoriHapus","Hapus kategori "+n+"? Itemnya tidak ikut terhapus.",()=>{
+      m.kategori=m.kategori.filter(k=>k!==n);aktif().forEach(x=>{if(x.kategori===n)x.kategori="";});
+      segarkan(idx);$("status").textContent="✅ Kategori dihapus, itemnya tetap ada.";});};
+  $("dataset").onchange=()=>segarkan(0);
+  $("item").onchange=()=>segarkan(Number($("item").value));
+  $("simpan").onclick=()=>{const x=baca();if(!x.nama){$("status").textContent="⚠️ Nama wajib diisi.";return;}
+    if(!aktif().length)aktif().push(x);else aktif()[idx]=x;segarkan(idx);$("status").textContent="✅ Item tersimpan di alat. Unduh index.html untuk publish.";};
+  $("baru").onclick=()=>{if(aktif().length>=8){$("status").textContent="🔒 Batas demo 8 item. Paket lengkap tanpa batas.";return;}aktif().push({nama:"Produk Baru",harga:"",hargaCoret:"",deskripsi:"Deskripsi produk Anda",foto:"img/placeholder.jpg",badge:"BARU",kategori:$("kategoriAda").value||""});
+    segarkan(aktif().length-1);$("status").textContent="✅ Item baru ditambah. Edit namanya lalu Simpan Item.";$("nama").scrollIntoView({behavior:"smooth",block:"center"});$("nama").focus();$("nama").select();};
+  $("hapus").onclick=()=>{if(!aktif().length)return;
+    duaKlik("hapus","Hapus item ini?",()=>{aktif().splice(idx,1);segarkan(idx);
+      $("status").textContent="✅ Item dihapus. Unduh index.html untuk publish.";});};
+  const geser=a=>{const arr=aktif(),j=idx+a;if(j<0||j>=arr.length)return;[arr[idx],arr[j]]=[arr[j],arr[idx]];segarkan(j);};
+  $("naik").onclick=()=>geser(-1);$("turun").onclick=()=>geser(1);
+  $("upload").onchange=e=>{
+    const f=e.target.files[0];if(!f)return;const img=new Image();
+    img.onload=()=>{const s=Math.min(1,800/img.naturalWidth,600/img.naturalHeight);
+      const c=document.createElement("canvas");c.width=Math.round(img.naturalWidth*s);c.height=Math.round(img.naturalHeight*s);
+      c.getContext("2d").drawImage(img,0,0,c.width,c.height);
+      const x=baca();x.foto=c.toDataURL("image/jpeg",.82);
+      if(!aktif().length)aktif().push(x);else aktif()[idx]=x;segarkan(idx);
+      $("status").textContent="✅ Foto tertanam. Unduh index.html untuk publish.";};
+    img.src=URL.createObjectURL(f);
+  };
+  $("unduh").onclick=()=>{unduh("index.html",gantiDataEtalase(htmlAsli,data,meta),"text/html");
+    $("status").textContent="✅ index.html siap publish terunduh. Upload menggantikan file lama.";};
+  $("export").onclick=()=>{const out={};Object.keys(data).forEach(n=>{out[n]=data[n];out[n+"_META"]=meta[n];});
+    unduh("data-etalase-sawahweb.json",JSON.stringify(out,null,2),"application/json");};
+}
+</script></body></html>
