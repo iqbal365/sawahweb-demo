@@ -1,4 +1,4 @@
-KREDIT FOTO — SawahWeb v3
+KREDIT FOTO — SawahWeb v4
 ============================================================
 
 Semua foto contoh di paket ini berlisensi bebas untuk pemakaian komersial:
@@ -145,16 +145,16 @@ Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 Sumber    : https://www.rawpixel.com/image/3283473/free-photo-image-wedding-marriage-background
 
 File      : 5-portofolio-kreator/img/karya-1.jpg
-Judul     : camera-photography-lens-colors
-Fotografer: pixellaphoto
+Judul     : Food Plate (memotret makanan dengan HP)
+Fotografer: Toronto Eaters
 Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-Sumber    : https://www.flickr.com/photos/137643065@N06/24326683405
+Sumber    : https://stocksnap.io/photo/food-plate-YEBI1N2K7S
 
 File      : 5-portofolio-kreator/img/karya-2.jpg
-Judul     : Picture This (Explore)
-Fotografer: sjpowermac
+Judul     : Man Camera (videografer)
+Fotografer: Mike Moloney
 Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-Sumber    : https://www.flickr.com/photos/41890311@N06/32152215146
+Sumber    : https://stocksnap.io/photo/man-camera-WCBSZOLB8B
 
 File      : 5-portofolio-kreator/img/karya-3.jpg
 Judul     : Office Work
@@ -163,10 +163,10 @@ Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 Sumber    : https://stocksnap.io/photo/office-work-3TJ6NCTIRT
 
 File      : 5-portofolio-kreator/img/karya-4.jpg
-Judul     : Bombus fraternus, m, bottom and legs, Charleston Co., SC_2016-09-14-11.03
-Fotografer: Sam Droege
-Lisensi   : pdm 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
-Sumber    : https://www.flickr.com/photos/54563451@N08/29381797553
+Judul     : Free rice bowl image (nasi bakul)
+Fotografer: None
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.rawpixel.com/image/5914902/image-background-public-domain-table
 
 File      : 5-portofolio-kreator/img/karya-5.jpg
 Judul     : Free phone camera recording image
@@ -175,7 +175,17 @@ Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 Sumber    : https://www.rawpixel.com/image/5926341/photo-image-public-domain-ocean-nature
 
 File      : 5-portofolio-kreator/img/karya-6.jpg
-Judul     : Drone Camera
-Fotografer: Jason Blackeye
+Judul     : Technology Gadgets (kamera di tangan, senja)
+Fotografer: Jean-Pierre Brungs
 Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-Sumber    : https://stocksnap.io/photo/drone-camera-KFHFK9OLP7
+Sumber    : https://stocksnap.io/photo/technology-gadgets-3ILV0PLWO4
+
+Catatan v4: semua foto diberi grading warna hangat seragam (gaya SawahWeb)
+
+KREDIT AUDIO VIDEO TUTORIAL
+---------------------------
+Musik latar Video-Tutorial-Ganti-Foto.mp4:
+"Carefree" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+Perubahan: dipotong, volume diturunkan di bawah narasi, fade out di akhir.

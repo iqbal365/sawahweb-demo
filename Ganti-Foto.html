@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ganti Foto SawahWeb — Tanpa Ribet Nama File</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#FFF8E7;color:#263238;line-height:1.55}
+  header{background:#1B4D2E;color:#FFF8E7;padding:28px 20px 22px;text-align:center}
+  header h1{margin:0 0 6px;font-size:clamp(26px,6vw,40px)}
+  header p{margin:0;opacity:.92}
+  main{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+  .kartu{background:#fff;border:2.5px solid #263238;border-radius:18px;box-shadow:5px 5px 0 rgba(38,50,56,.15);padding:20px;margin:18px 0}
+  .kartu h2{margin:0 0 10px;color:#1B4D2E;font-size:20px}
+  label{display:block;font-weight:700;margin:14px 0 6px}
+  select,input[type=file]{width:100%;padding:12px;border:2px solid #B9C9B4;border-radius:12px;font-size:16px;background:#fff}
+  button{display:block;width:100%;margin-top:18px;padding:15px;border:0;border-radius:999px;background:#2E7D32;color:#fff;font-size:18px;font-weight:800;cursor:pointer}
+  button:disabled{background:#A5B8A0;cursor:not-allowed}
+  #pratinjau{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;border:2.5px solid #263238;display:none;margin-top:14px}
+  .hasil{background:#E8F5E9;border:2px dashed #2E7D32;border-radius:14px;padding:14px;margin-top:16px;display:none}
+  .hasil code{background:#fff;padding:2px 8px;border-radius:8px;font-weight:700}
+  .kecil{font-size:14px;color:#546E7A}
+  code{background:#FFF3D6;padding:1px 7px;border-radius:7px}
+  ol,ul{padding-left:22px}
+  .penting{background:#FFF3D6;border-left:6px solid #F2B705;border-radius:12px;padding:14px 16px}
+</style>
+</head>
+<body>
+<header>
+  <h1>🌾 Ganti Foto SawahWeb</h1>
+  <p>Foto Anda bernama apa pun — misalnya <b>spatula.jpg</b> — biar alat ini yang menyesuaikan namanya.</p>
+</header>
+<main>
+  <div class="kartu">
+    <h2>Kenapa nama file contohnya “keripik.jpg”?</h2>
+    <p>Nama file itu cuma <b>label slot</b> — seperti label di rak. Pengunjung website <b>tidak melihat</b> nama file, mereka hanya melihat fotonya. Jadi foto spatula Anda boleh saja masuk slot <code>produk-keripik.jpg</code>, tampilannya tetap foto spatula. Tapi kalau terasa aneh, ada dua cara rapi di bawah ini — alat ini cara paling gampangnya.</p>
+  </div>
+
+  <div class="kartu">
+    <h2>Cara 1 — Pakai alat ini (tanpa edit kode, tanpa rename manual)</h2>
+    <label for="template">1. Pilih template Anda</label>
+    <select id="template"></select>
+
+    <label for="slot">2. Pilih slot foto yang mau diganti</label>
+    <select id="slot"></select>
+
+    <label for="foto">3. Pilih foto Anda (nama file bebas, mis. spatula.jpg)</label>
+    <input type="file" id="foto" accept="image/*">
+    <img id="pratinjau" alt="Pratinjau foto Anda">
+
+    <button id="unduh" disabled>⬇️ Unduh Foto dengan Nama Slot yang Benar</button>
+    <div class="hasil" id="hasil"></div>
+    <p class="kecil">Foto otomatis dipotong rapi 800×600 dan dikompres ringan. Alat ini berjalan 100% offline di browser Anda — foto tidak dikirim ke mana pun.</p>
+  </div>
+
+  <div class="kartu">
+    <h2>Setelah unduh, lakukan ini</h2>
+    <ol>
+      <li>Pindahkan file hasil unduhan ke folder <code>img/</code> di dalam folder template Anda.</li>
+      <li>Kalau ditanya, pilih <b>Timpa / Replace</b>.</li>
+      <li>Refresh website Anda — foto baru tampil. Selesai!</li>
+    </ol>
+    <div class="penting">
+      <b>Bisa diganti kapan pun!</b> Sebelum website online boleh, <b>sesudah online / sudah pakai domain juga boleh</b> — tidak perlu membuat ulang website. Cukup upload ulang file foto yang berubah saja (atau timpa lewat File Manager hosting), lalu refresh. Langkah per tempat online ada di Panduan Bab 2.6.
+    </div>
+  </div>
+
+  <div class="kartu">
+    <h2>Cara 2 — Nama file bebas (edit satu baris)</h2>
+    <p>Kalau Anda ingin nama file tetap <code>spatula.jpg</code>:</p>
+    <ol>
+      <li>Taruh <code>spatula.jpg</code> di folder <code>img/</code>.</li>
+      <li>Buka <code>index.html</code> dengan Notepad/TextEdit, cari penanda <code>&lt;!-- GANTI FOTO ... --&gt;</code>.</li>
+      <li>Ubah satu baris ini:</li>
+    </ol>
+    <p><code>&lt;img src="img/produk-keripik.jpg" ...&gt;</code><br>menjadi<br><code>&lt;img src="img/spatula.jpg" ...&gt;</code></p>
+    <p>Simpan, refresh. Nama file bebas, huruf kecil semua, tanpa spasi (pakai tanda hubung: <code>spatula-kayu.jpg</code>).</p>
+  </div>
+
+  <p class="kecil" style="text-align:center">SawahWeb by Dunia Stickman 🌾</p>
+</main>
+
+<script>
+// Daftar slot foto per template (nama file = label slot di folder img/)
+var SLOT = {
+  "1-kuliner-warung-makan": ["menu-bakso.jpg","menu-mie-ayam.jpg","menu-nasi-goreng.jpg","menu-sate.jpg","menu-es-teh.jpg","menu-keripik.jpg"],
+  "2-toko-online": ["produk-keripik.jpg","produk-kopi.jpg","produk-madu.jpg","produk-sambal.jpg","produk-tas.jpg","produk-kaos.jpg"],
+  "3-jasa-barbershop": ["layanan-potong.jpg","layanan-cukur.jpg","layanan-styling.jpg","layanan-keramas.jpg","galeri-1.jpg","galeri-2.jpg","galeri-3.jpg"],
+  "4-undangan-pernikahan": ["galeri-1.jpg","galeri-2.jpg","galeri-3.jpg","galeri-4.jpg"],
+  "5-portofolio-kreator": ["karya-1.jpg","karya-2.jpg","karya-3.jpg","karya-4.jpg","karya-5.jpg","karya-6.jpg"]
+};
+var NAMA_TEMPLATE = {
+  "1-kuliner-warung-makan": "1 — Kuliner / Warung Makan",
+  "2-toko-online": "2 — Toko Online",
+  "3-jasa-barbershop": "3 — Barbershop / Jasa",
+  "4-undangan-pernikahan": "4 — Undangan Pernikahan",
+  "5-portofolio-kreator": "5 — Portofolio Kreator"
+};
+
+// Fungsi murni (diuji terpisah): nama unduhan selalu nama slot yang dipilih,
+// apa pun nama foto asli customer (spatula.jpg -> produk-keripik.jpg).
+function namaUnduhan(template, slot) {
+  if (!SLOT[template] || SLOT[template].indexOf(slot) === -1) return null;
+  return slot;
+}
+// Potong tengah rasio 4:3 -> 800x600.
+function hitungPotong(w, h) {
+  var rasio = 4 / 3, sw = w, sh = h;
+  if (w / h > rasio) { sw = Math.round(h * rasio); } else { sh = Math.round(w / rasio); }
+  return { sx: Math.round((w - sw) / 2), sy: Math.round((h - sh) / 2), sw: sw, sh: sh, dw: 800, dh: 600 };
+}
+
+if (typeof document !== "undefined") {
+  var elTemplate = document.getElementById("template");
+  var elSlot = document.getElementById("slot");
+  var elFoto = document.getElementById("foto");
+  var elUnduh = document.getElementById("unduh");
+  var elPratinjau = document.getElementById("pratinjau");
+  var elHasil = document.getElementById("hasil");
+  var gambar = null;
+
+  Object.keys(SLOT).forEach(function (k) {
+    var o = document.createElement("option"); o.value = k; o.textContent = NAMA_TEMPLATE[k];
+    elTemplate.appendChild(o);
+  });
+  function isiSlot() {
+    elSlot.innerHTML = "";
+    SLOT[elTemplate.value].forEach(function (s) {
+      var o = document.createElement("option"); o.value = s; o.textContent = "img/" + s;
+      elSlot.appendChild(o);
+    });
+  }
+  elTemplate.addEventListener("change", isiSlot);
+  isiSlot();
+
+  elFoto.addEventListener("change", function () {
+    var file = elFoto.files && elFoto.files[0];
+    if (!file) { gambar = null; elUnduh.disabled = true; elPratinjau.style.display = "none"; return; }
+    var url = URL.createObjectURL(file);
+    gambar = new Image();
+    gambar.onload = function () {
+      elPratinjau.src = url; elPratinjau.style.display = "block";
+      elUnduh.disabled = false;
+    };
+    gambar.src = url;
+  });
+
+  elUnduh.addEventListener("click", function () {
+    if (!gambar) return;
+    var nama = namaUnduhan(elTemplate.value, elSlot.value);
+    if (!nama) return;
+    var p = hitungPotong(gambar.naturalWidth, gambar.naturalHeight);
+    var canvas = document.createElement("canvas");
+    canvas.width = p.dw; canvas.height = p.dh;
+    canvas.getContext("2d").drawImage(gambar, p.sx, p.sy, p.sw, p.sh, 0, 0, p.dw, p.dh);
+    canvas.toBlob(function (blob) {
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = nama;
+      document.body.appendChild(a); a.click(); a.remove();
+      elHasil.style.display = "block";
+      elHasil.innerHTML = "✅ Berhasil! Foto Anda terunduh sebagai <code>" + nama + "</code>.<br>" +
+        "Pindahkan ke folder <code>" + elTemplate.value + "/img/</code>, pilih <b>Timpa / Replace</b>, lalu refresh website Anda." +
+        "<br><span class='kecil'>Sudah online pun tidak masalah: upload ulang file ini saja ke tempat website Anda berada.</span>";
+    }, "image/jpeg", 0.85);
+  });
+}
+</script>
+</body>
+</html>

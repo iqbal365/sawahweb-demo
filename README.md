@@ -21,7 +21,7 @@ Buka halaman utama repo ini di GitHub Pages, lalu klik kartunya:
 ## 📦 Paket Lengkapnya
 
 Repo ini hanya **demo tampilan**. Paket lengkap berisi kelima template +
-**Panduan Lengkap SawahWeb 18 halaman**:
+**Panduan Lengkap SawahWeb 22 halaman + alat Ganti-Foto.html (nama foto Anda bebas, mis. spatula.jpg) + video tutorial ganti foto 52 detik (`tutorial.mp4`)**:
 
 - ✏️ Edit dasar: teks, harga, foto, nomor WhatsApp (tanpa coding)
 - 🚀 Online gratis: Netlify Drop, Cloudflare Pages, GitHub Pages
@@ -29,7 +29,7 @@ Repo ini hanya **demo tampilan**. Paket lengkap berisi kelima template +
 - 🛠️ Pasang di **WordPress** (hosting/cPanel, halaman depan, .com vs .org)
 - 🌐 Alternatif Google Sites & Canva Website
 - 💰 **Bab jasa pasang ke customer**: alur order, saran harga Rp79–149 ribu,
-  template chat WhatsApp, checklist pengerjaan — lisensi jasa termasuk!
+  template chat WhatsApp, checklist pengerjaan — bonus lisensi bantu pasang termasuk!
 
 👉 **Beli di Lynk.id: https://lynk.id/iqbal1256ardian/oj59oe0m1m8y**
 (Rp49.000, harga coret Rp149.000 — sekali bayar, pakai selamanya)
