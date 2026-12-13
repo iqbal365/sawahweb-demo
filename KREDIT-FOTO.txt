@@ -1,0 +1,181 @@
+KREDIT FOTO — SawahWeb v3
+============================================================
+
+Semua foto contoh di paket ini berlisensi bebas untuk pemakaian komersial:
+CC0 / Public Domain Mark (tanpa atribusi wajib), Pexels License, dan satu foto
+CC BY (atribusi tercantum di bawah). Anda boleh memakai foto contoh ini di website
+Anda, atau menggantinya dengan foto produk Anda sendiri (disarankan, lihat Panduan bab 2.4-2.7).
+
+File      : 1-kuliner-warung-makan/img/menu-bakso.jpg
+Judul     : Bakso Mie Ayam Indonesian Meatball and Noodle Soup
+Fotografer: Bajinra
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en/)
+Sumber    : https://commons.wikimedia.org/w/index.php?curid=141518913
+
+File      : 1-kuliner-warung-makan/img/menu-es-teh.jpg
+Judul     : ice tea glass in vietnam trà đá việt nam
+Fotografer: Saigon Time
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.flickr.com/photos/117673294@N04/43670804651
+
+File      : 1-kuliner-warung-makan/img/menu-keripik.jpg
+Judul     : None
+Fotografer: None
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.rawpixel.com/image/6050213/free-public-domain-cc0-photo
+
+File      : 1-kuliner-warung-makan/img/menu-mie-ayam.jpg
+Judul     : Tsukemen bowls
+Fotografer: Douglas Perkins
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en)
+Sumber    : https://commons.wikimedia.org/w/index.php?curid=39923890
+
+File      : 1-kuliner-warung-makan/img/menu-nasi-goreng.jpg
+Judul     : A black plate of shrimp fried rice with carrots and green veggies, topped with two large shrimp, served with cucumber slices and a lime wedge on a silver table.
+Fotografer: Faisal Ahammad
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://wordpress.org/photos/photo/46069c21c8/
+
+File      : 1-kuliner-warung-makan/img/menu-sate.jpg
+Judul     : Grilling chicken skewers
+Fotografer: Jakub Kapusnak
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.rawpixel.com/image/448233/free-photo-image-street-food-satay-market
+
+File      : 2-toko-online/img/produk-kaos.jpg
+Judul     : Stack of folded t-shirts
+Fotografer: None
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.rawpixel.com/image/11515803/stack-folded-t-shirts
+
+File      : 2-toko-online/img/produk-keripik.jpg
+Judul     : Banana Chips
+Fotografer: Krzysztof%20Puszczy%u0144ski
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://stocksnap.io/photo/banana-chips-MIN3W0CKZY
+
+File      : 2-toko-online/img/produk-kopi.jpg
+Judul     : Coffee beans bags
+Fotografer: None
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.rawpixel.com/image/6039511/photo-image-public-domain-coffee-free
+
+File      : 2-toko-online/img/produk-madu.jpg
+Judul     : Big Honey Jar
+Fotografer: Alabama Extension
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.flickr.com/photos/184594136@N08/51330848773
+
+File      : 2-toko-online/img/produk-sambal.jpg
+Judul     : A brown bowl containing chopped white onions, green onion stalks, and a red condiment, likely chili sauce or paste, placed on a light gray surface.
+Fotografer: Yam B Chhetri
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://wordpress.org/photos/photo/68868197d8/
+
+File      : 2-toko-online/img/produk-tas.jpg
+Judul     : Handmade natural organic rattan handbag. Tropical island of Bali. Eco-bag concept. Ecobags from Bali.
+Fotografer: Artem Beliaikin
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.flickr.com/photos/157635012@N07/42585401221
+
+File      : 3-jasa-barbershop/img/galeri-1.jpg
+Judul     : haircut
+Fotografer: Andre Deak
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.flickr.com/photos/30578078@N00/2474571722
+
+File      : 3-jasa-barbershop/img/galeri-2.jpg
+Judul     : Dom's Barber Shop
+Fotografer: CLender
+Lisensi   : CC BY 2.0 (atribusi wajib, tercantum di file ini) (https://creativecommons.org/licenses/by/2.0/)
+Sumber    : https://www.flickr.com/photos/43547797@N00/3646053016
+
+File      : 3-jasa-barbershop/img/galeri-3.jpg
+Judul     : Tools of the Trade
+Fotografer: comedy_nose
+Lisensi   : pdm 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+Sumber    : https://www.flickr.com/photos/23408922@N07/4058072511
+
+File      : 3-jasa-barbershop/img/layanan-cukur.jpg
+Judul     : Barber Razor
+Fotografer: Nick Demou
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://stocksnap.io/photo/barber-razor-06HGN8LMUX
+
+File      : 3-jasa-barbershop/img/layanan-keramas.jpg
+Judul     : Person washing woman's hair
+Fotografer: cottonbro studio
+Lisensi   : Pexels License (free commercial use, no attribution required) (https://www.pexels.com/license/)
+Sumber    : https://www.pexels.com/photo/3993449/
+
+File      : 3-jasa-barbershop/img/layanan-potong.jpg
+Judul     : Man getting his beard shaved in a barber shop
+Fotografer: Phan Văn Công
+Lisensi   : pdm 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+Sumber    : https://www.flickr.com/photos/139645204@N07/25977211961
+
+File      : 3-jasa-barbershop/img/layanan-styling.jpg
+Judul     : Wavy hair cut
+Fotografer: endafterend
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.flickr.com/photos/204845147@N07/55560640342
+
+File      : 4-undangan-pernikahan/img/galeri-1.jpg
+Judul     : Wedding bouquet
+Fotografer: freestocks.org
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.flickr.com/photos/135396164@N05/26404372915
+
+File      : 4-undangan-pernikahan/img/galeri-2.jpg
+Judul     : Wedding Rings
+Fotografer: Birch Landing Home
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://stocksnap.io/photo/wedding-rings-C1ZAW5IMSC
+
+File      : 4-undangan-pernikahan/img/galeri-3.jpg
+Judul     : Bridal bouquet background
+Fotografer: None
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.rawpixel.com/image/6029615/photo-image-flower-public-domain-hand
+
+File      : 4-undangan-pernikahan/img/galeri-4.jpg
+Judul     : Bride pink bouquet lace dress
+Fotografer: None
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.rawpixel.com/image/3283473/free-photo-image-wedding-marriage-background
+
+File      : 5-portofolio-kreator/img/karya-1.jpg
+Judul     : camera-photography-lens-colors
+Fotografer: pixellaphoto
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.flickr.com/photos/137643065@N06/24326683405
+
+File      : 5-portofolio-kreator/img/karya-2.jpg
+Judul     : Picture This (Explore)
+Fotografer: sjpowermac
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.flickr.com/photos/41890311@N06/32152215146
+
+File      : 5-portofolio-kreator/img/karya-3.jpg
+Judul     : Office Work
+Fotografer: Thomas Litangen
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://stocksnap.io/photo/office-work-3TJ6NCTIRT
+
+File      : 5-portofolio-kreator/img/karya-4.jpg
+Judul     : Bombus fraternus, m, bottom and legs, Charleston Co., SC_2016-09-14-11.03
+Fotografer: Sam Droege
+Lisensi   : pdm 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)
+Sumber    : https://www.flickr.com/photos/54563451@N08/29381797553
+
+File      : 5-portofolio-kreator/img/karya-5.jpg
+Judul     : Free phone camera recording image
+Fotografer: None
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://www.rawpixel.com/image/5926341/photo-image-public-domain-ocean-nature
+
+File      : 5-portofolio-kreator/img/karya-6.jpg
+Judul     : Drone Camera
+Fotografer: Jason Blackeye
+Lisensi   : cc0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Sumber    : https://stocksnap.io/photo/drone-camera-KFHFK9OLP7

@@ -14,7 +14,7 @@ Buka halaman utama repo ini di GitHub Pages, lalu klik kartunya:
 |---|---|---|
 | [🍜 Kuliner / Warung Makan](demo/1-kuliner-warung-makan/) | Warung, kedai, catering | Menu + tombol pesan WA per menu |
 | [🛍️ Toko Online](demo/2-toko-online/) | Toko & penjual online | Etalase harga coret, tombol beli ke WA |
-| [🔧 Jasa + Booking](demo/3-jasa-bengkel/) | Bengkel, laundry, salon, jasa apa pun | Layanan + form booking ke WA |
+| [🔧 Jasa + Booking](demo/3-jasa-barbershop/) | Barbershop, laundry, salon, jasa apa pun | Layanan + form booking ke WA |
 | [💌 Undangan Pernikahan](demo/4-undangan-pernikahan/) | Calon pengantin | Hitung mundur, RSVP, Maps, amplop digital |
 | [🎬 Portofolio Kreator](demo/5-portofolio-kreator/) | Freelancer & kreator | Karya, paket layanan, testimoni |
 
